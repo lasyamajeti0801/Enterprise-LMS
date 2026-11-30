@@ -10,6 +10,7 @@ from enum import Enum
 
 
 class BENCHMARK_GAMIFICATION_LIFT_BloomLevel(Enum):
+    """Class `BENCHMARK_GAMIFICATION_LIFT_BloomLevel` implementation."""
     REMEMBER = "remember"
     UNDERSTAND = "understand"
     APPLY = "apply"
@@ -19,6 +20,7 @@ class BENCHMARK_GAMIFICATION_LIFT_BloomLevel(Enum):
 
 
 class BENCHMARK_GAMIFICATION_LIFT_CompetencyTier(Enum):
+    """Class `BENCHMARK_GAMIFICATION_LIFT_CompetencyTier` implementation."""
     NOVICE = "novice"
     INTERMEDIATE = "intermediate"
     ADVANCED = "advanced"
@@ -27,6 +29,7 @@ class BENCHMARK_GAMIFICATION_LIFT_CompetencyTier(Enum):
 
 @dataclass
 class BenchmarkGamificationLiftRecord:
+    """Class `BenchmarkGamificationLiftRecord` implementation."""
     identifier: str
     title: str
     category: str
