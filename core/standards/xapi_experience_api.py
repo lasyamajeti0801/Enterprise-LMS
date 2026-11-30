@@ -10,6 +10,7 @@ from enum import Enum
 
 
 class XAPI_EXPERIENCE_API_BloomLevel(Enum):
+    """Class `XAPI_EXPERIENCE_API_BloomLevel` implementation."""
     REMEMBER = "remember"
     UNDERSTAND = "understand"
     APPLY = "apply"
@@ -19,6 +20,7 @@ class XAPI_EXPERIENCE_API_BloomLevel(Enum):
 
 
 class XAPI_EXPERIENCE_API_CompetencyTier(Enum):
+    """Class `XAPI_EXPERIENCE_API_CompetencyTier` implementation."""
     NOVICE = "novice"
     INTERMEDIATE = "intermediate"
     ADVANCED = "advanced"
@@ -27,6 +29,7 @@ class XAPI_EXPERIENCE_API_CompetencyTier(Enum):
 
 @dataclass
 class XapiExperienceApiRecord:
+    """Class `XapiExperienceApiRecord` implementation."""
     identifier: str
     title: str
     category: str
