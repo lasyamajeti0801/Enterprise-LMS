@@ -10,6 +10,7 @@ from enum import Enum
 
 
 class BENCHMARK_PEER_LEARNING_BloomLevel(Enum):
+    """Class `BENCHMARK_PEER_LEARNING_BloomLevel` implementation."""
     REMEMBER = "remember"
     UNDERSTAND = "understand"
     APPLY = "apply"
@@ -19,6 +20,7 @@ class BENCHMARK_PEER_LEARNING_BloomLevel(Enum):
 
 
 class BENCHMARK_PEER_LEARNING_CompetencyTier(Enum):
+    """Class `BENCHMARK_PEER_LEARNING_CompetencyTier` implementation."""
     NOVICE = "novice"
     INTERMEDIATE = "intermediate"
     ADVANCED = "advanced"
@@ -27,6 +29,7 @@ class BENCHMARK_PEER_LEARNING_CompetencyTier(Enum):
 
 @dataclass
 class BenchmarkPeerLearningRecord:
+    """Class `BenchmarkPeerLearningRecord` implementation."""
     identifier: str
     title: str
     category: str
