@@ -10,6 +10,7 @@ from enum import Enum
 
 
 class CS2023_NETWORKING_BloomLevel(Enum):
+    """Class `CS2023_NETWORKING_BloomLevel` implementation."""
     REMEMBER = "remember"
     UNDERSTAND = "understand"
     APPLY = "apply"
@@ -19,6 +20,7 @@ class CS2023_NETWORKING_BloomLevel(Enum):
 
 
 class CS2023_NETWORKING_CompetencyTier(Enum):
+    """Class `CS2023_NETWORKING_CompetencyTier` implementation."""
     NOVICE = "novice"
     INTERMEDIATE = "intermediate"
     ADVANCED = "advanced"
@@ -27,6 +29,7 @@ class CS2023_NETWORKING_CompetencyTier(Enum):
 
 @dataclass
 class Cs2023NetworkingRecord:
+    """Class `Cs2023NetworkingRecord` implementation."""
     identifier: str
     title: str
     category: str
