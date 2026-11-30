@@ -10,6 +10,7 @@ from enum import Enum
 
 
 class COMPETENCY_TAXONOMY_MAP_BloomLevel(Enum):
+    """Class `COMPETENCY_TAXONOMY_MAP_BloomLevel` implementation."""
     REMEMBER = "remember"
     UNDERSTAND = "understand"
     APPLY = "apply"
@@ -19,6 +20,7 @@ class COMPETENCY_TAXONOMY_MAP_BloomLevel(Enum):
 
 
 class COMPETENCY_TAXONOMY_MAP_CompetencyTier(Enum):
+    """Class `COMPETENCY_TAXONOMY_MAP_CompetencyTier` implementation."""
     NOVICE = "novice"
     INTERMEDIATE = "intermediate"
     ADVANCED = "advanced"
@@ -27,6 +29,7 @@ class COMPETENCY_TAXONOMY_MAP_CompetencyTier(Enum):
 
 @dataclass
 class CompetencyTaxonomyMapRecord:
+    """Class `CompetencyTaxonomyMapRecord` implementation."""
     identifier: str
     title: str
     category: str
