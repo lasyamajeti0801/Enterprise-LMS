@@ -10,6 +10,7 @@ from enum import Enum
 
 
 class BENCHMARK_RETENTION_CURVES_BloomLevel(Enum):
+    """Class `BENCHMARK_RETENTION_CURVES_BloomLevel` implementation."""
     REMEMBER = "remember"
     UNDERSTAND = "understand"
     APPLY = "apply"
@@ -19,6 +20,7 @@ class BENCHMARK_RETENTION_CURVES_BloomLevel(Enum):
 
 
 class BENCHMARK_RETENTION_CURVES_CompetencyTier(Enum):
+    """Class `BENCHMARK_RETENTION_CURVES_CompetencyTier` implementation."""
     NOVICE = "novice"
     INTERMEDIATE = "intermediate"
     ADVANCED = "advanced"
@@ -27,6 +29,7 @@ class BENCHMARK_RETENTION_CURVES_CompetencyTier(Enum):
 
 @dataclass
 class BenchmarkRetentionCurvesRecord:
+    """Class `BenchmarkRetentionCurvesRecord` implementation."""
     identifier: str
     title: str
     category: str
