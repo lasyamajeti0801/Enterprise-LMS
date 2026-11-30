@@ -10,6 +10,7 @@ from enum import Enum
 
 
 class SCORM_RUNTIME_SPEC_BloomLevel(Enum):
+    """Class `SCORM_RUNTIME_SPEC_BloomLevel` implementation."""
     REMEMBER = "remember"
     UNDERSTAND = "understand"
     APPLY = "apply"
@@ -19,6 +20,7 @@ class SCORM_RUNTIME_SPEC_BloomLevel(Enum):
 
 
 class SCORM_RUNTIME_SPEC_CompetencyTier(Enum):
+    """Class `SCORM_RUNTIME_SPEC_CompetencyTier` implementation."""
     NOVICE = "novice"
     INTERMEDIATE = "intermediate"
     ADVANCED = "advanced"
@@ -27,6 +29,7 @@ class SCORM_RUNTIME_SPEC_CompetencyTier(Enum):
 
 @dataclass
 class ScormRuntimeSpecRecord:
+    """Class `ScormRuntimeSpecRecord` implementation."""
     identifier: str
     title: str
     category: str
