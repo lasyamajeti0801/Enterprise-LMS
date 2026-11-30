@@ -61,6 +61,7 @@ class NotificationService:
 
 # Event handlers for automated system notifications
 def _on_assignment_graded(student_id, assignment_id, score):
+    """Function `_on_assignment_graded` implementation."""
     student = get_session().query(StudentProfile).filter_by(id=student_id).first()
     if student:
         NotificationService.send_notification(
