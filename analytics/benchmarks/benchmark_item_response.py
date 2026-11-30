@@ -10,6 +10,7 @@ from enum import Enum
 
 
 class BENCHMARK_ITEM_RESPONSE_BloomLevel(Enum):
+    """Class `BENCHMARK_ITEM_RESPONSE_BloomLevel` implementation."""
     REMEMBER = "remember"
     UNDERSTAND = "understand"
     APPLY = "apply"
@@ -19,6 +20,7 @@ class BENCHMARK_ITEM_RESPONSE_BloomLevel(Enum):
 
 
 class BENCHMARK_ITEM_RESPONSE_CompetencyTier(Enum):
+    """Class `BENCHMARK_ITEM_RESPONSE_CompetencyTier` implementation."""
     NOVICE = "novice"
     INTERMEDIATE = "intermediate"
     ADVANCED = "advanced"
@@ -27,6 +29,7 @@ class BENCHMARK_ITEM_RESPONSE_CompetencyTier(Enum):
 
 @dataclass
 class BenchmarkItemResponseRecord:
+    """Class `BenchmarkItemResponseRecord` implementation."""
     identifier: str
     title: str
     category: str
