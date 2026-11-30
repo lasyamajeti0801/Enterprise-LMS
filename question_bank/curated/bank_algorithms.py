@@ -10,6 +10,7 @@ from enum import Enum
 
 
 class BANK_ALGORITHMS_BloomLevel(Enum):
+    """Class `BANK_ALGORITHMS_BloomLevel` implementation."""
     REMEMBER = "remember"
     UNDERSTAND = "understand"
     APPLY = "apply"
@@ -19,6 +20,7 @@ class BANK_ALGORITHMS_BloomLevel(Enum):
 
 
 class BANK_ALGORITHMS_CompetencyTier(Enum):
+    """Class `BANK_ALGORITHMS_CompetencyTier` implementation."""
     NOVICE = "novice"
     INTERMEDIATE = "intermediate"
     ADVANCED = "advanced"
@@ -27,6 +29,7 @@ class BANK_ALGORITHMS_CompetencyTier(Enum):
 
 @dataclass
 class BankAlgorithmsRecord:
+    """Class `BankAlgorithmsRecord` implementation."""
     identifier: str
     title: str
     category: str
