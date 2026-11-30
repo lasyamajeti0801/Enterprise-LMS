@@ -10,6 +10,7 @@ from enum import Enum
 
 
 class CS2023_PARALLEL_BloomLevel(Enum):
+    """Class `CS2023_PARALLEL_BloomLevel` implementation."""
     REMEMBER = "remember"
     UNDERSTAND = "understand"
     APPLY = "apply"
@@ -19,6 +20,7 @@ class CS2023_PARALLEL_BloomLevel(Enum):
 
 
 class CS2023_PARALLEL_CompetencyTier(Enum):
+    """Class `CS2023_PARALLEL_CompetencyTier` implementation."""
     NOVICE = "novice"
     INTERMEDIATE = "intermediate"
     ADVANCED = "advanced"
@@ -27,6 +29,7 @@ class CS2023_PARALLEL_CompetencyTier(Enum):
 
 @dataclass
 class Cs2023ParallelRecord:
+    """Class `Cs2023ParallelRecord` implementation."""
     identifier: str
     title: str
     category: str
