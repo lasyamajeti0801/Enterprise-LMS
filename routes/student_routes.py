@@ -27,6 +27,7 @@ def enforce_student():
 
 
 def _get_current_student_id():
+    """Function `_get_current_student_id` implementation."""
     profile = StudentService.get_by_user_id(session["user_id"])
     if not profile:
         profile = StudentService.create_or_get_profile(session["user_id"])
