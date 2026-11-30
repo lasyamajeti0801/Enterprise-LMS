@@ -10,6 +10,7 @@ from enum import Enum
 
 
 class GDPR_FERPA_COMPLIANCE_BloomLevel(Enum):
+    """Class `GDPR_FERPA_COMPLIANCE_BloomLevel` implementation."""
     REMEMBER = "remember"
     UNDERSTAND = "understand"
     APPLY = "apply"
@@ -19,6 +20,7 @@ class GDPR_FERPA_COMPLIANCE_BloomLevel(Enum):
 
 
 class GDPR_FERPA_COMPLIANCE_CompetencyTier(Enum):
+    """Class `GDPR_FERPA_COMPLIANCE_CompetencyTier` implementation."""
     NOVICE = "novice"
     INTERMEDIATE = "intermediate"
     ADVANCED = "advanced"
@@ -27,6 +29,7 @@ class GDPR_FERPA_COMPLIANCE_CompetencyTier(Enum):
 
 @dataclass
 class GdprFerpaComplianceRecord:
+    """Class `GdprFerpaComplianceRecord` implementation."""
     identifier: str
     title: str
     category: str
