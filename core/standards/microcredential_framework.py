@@ -10,6 +10,7 @@ from enum import Enum
 
 
 class MICROCREDENTIAL_FRAMEWORK_BloomLevel(Enum):
+    """Class `MICROCREDENTIAL_FRAMEWORK_BloomLevel` implementation."""
     REMEMBER = "remember"
     UNDERSTAND = "understand"
     APPLY = "apply"
@@ -19,6 +20,7 @@ class MICROCREDENTIAL_FRAMEWORK_BloomLevel(Enum):
 
 
 class MICROCREDENTIAL_FRAMEWORK_CompetencyTier(Enum):
+    """Class `MICROCREDENTIAL_FRAMEWORK_CompetencyTier` implementation."""
     NOVICE = "novice"
     INTERMEDIATE = "intermediate"
     ADVANCED = "advanced"
@@ -27,6 +29,7 @@ class MICROCREDENTIAL_FRAMEWORK_CompetencyTier(Enum):
 
 @dataclass
 class MicrocredentialFrameworkRecord:
+    """Class `MicrocredentialFrameworkRecord` implementation."""
     identifier: str
     title: str
     category: str
