@@ -10,6 +10,7 @@ from enum import Enum
 
 
 class CALIPER_ANALYTICS_SPEC_BloomLevel(Enum):
+    """Class `CALIPER_ANALYTICS_SPEC_BloomLevel` implementation."""
     REMEMBER = "remember"
     UNDERSTAND = "understand"
     APPLY = "apply"
@@ -19,6 +20,7 @@ class CALIPER_ANALYTICS_SPEC_BloomLevel(Enum):
 
 
 class CALIPER_ANALYTICS_SPEC_CompetencyTier(Enum):
+    """Class `CALIPER_ANALYTICS_SPEC_CompetencyTier` implementation."""
     NOVICE = "novice"
     INTERMEDIATE = "intermediate"
     ADVANCED = "advanced"
@@ -27,6 +29,7 @@ class CALIPER_ANALYTICS_SPEC_CompetencyTier(Enum):
 
 @dataclass
 class CaliperAnalyticsSpecRecord:
+    """Class `CaliperAnalyticsSpecRecord` implementation."""
     identifier: str
     title: str
     category: str
