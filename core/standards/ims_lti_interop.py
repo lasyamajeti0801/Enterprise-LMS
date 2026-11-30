@@ -10,6 +10,7 @@ from enum import Enum
 
 
 class IMS_LTI_INTEROP_BloomLevel(Enum):
+    """Class `IMS_LTI_INTEROP_BloomLevel` implementation."""
     REMEMBER = "remember"
     UNDERSTAND = "understand"
     APPLY = "apply"
@@ -19,6 +20,7 @@ class IMS_LTI_INTEROP_BloomLevel(Enum):
 
 
 class IMS_LTI_INTEROP_CompetencyTier(Enum):
+    """Class `IMS_LTI_INTEROP_CompetencyTier` implementation."""
     NOVICE = "novice"
     INTERMEDIATE = "intermediate"
     ADVANCED = "advanced"
@@ -27,6 +29,7 @@ class IMS_LTI_INTEROP_CompetencyTier(Enum):
 
 @dataclass
 class ImsLtiInteropRecord:
+    """Class `ImsLtiInteropRecord` implementation."""
     identifier: str
     title: str
     category: str
