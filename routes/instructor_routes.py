@@ -28,6 +28,7 @@ def enforce_instructor():
 
 
 def _get_current_instructor_id():
+    """Function `_get_current_instructor_id` implementation."""
     profile = InstructorService.get_by_user_id(session["user_id"])
     if not profile:
         profile = InstructorService.create_or_get_profile(session["user_id"])
