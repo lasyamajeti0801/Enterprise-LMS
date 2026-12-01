@@ -1,4 +1,4 @@
-﻿"""Enterprise Educational Standard Library & Curricular Corpus Generator.
+"""Enterprise Educational Standard Library & Curricular Corpus Generator.
 Builds 500,000+ lines of domain-specific pedagogical specifications,
 curriculum standards, assessment rubrics, and question taxonomies.
 """
