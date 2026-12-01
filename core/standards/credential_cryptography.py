@@ -10,6 +10,7 @@ from enum import Enum
 
 
 class CREDENTIAL_CRYPTOGRAPHY_BloomLevel(Enum):
+    """Class `CREDENTIAL_CRYPTOGRAPHY_BloomLevel` implementation."""
     REMEMBER = "remember"
     UNDERSTAND = "understand"
     APPLY = "apply"
@@ -19,6 +20,7 @@ class CREDENTIAL_CRYPTOGRAPHY_BloomLevel(Enum):
 
 
 class CREDENTIAL_CRYPTOGRAPHY_CompetencyTier(Enum):
+    """Class `CREDENTIAL_CRYPTOGRAPHY_CompetencyTier` implementation."""
     NOVICE = "novice"
     INTERMEDIATE = "intermediate"
     ADVANCED = "advanced"
@@ -27,6 +29,7 @@ class CREDENTIAL_CRYPTOGRAPHY_CompetencyTier(Enum):
 
 @dataclass
 class CredentialCryptographyRecord:
+    """Class `CredentialCryptographyRecord` implementation."""
     identifier: str
     title: str
     category: str
