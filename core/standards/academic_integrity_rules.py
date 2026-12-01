@@ -10,6 +10,7 @@ from enum import Enum
 
 
 class ACADEMIC_INTEGRITY_RULES_BloomLevel(Enum):
+    """Class `ACADEMIC_INTEGRITY_RULES_BloomLevel` implementation."""
     REMEMBER = "remember"
     UNDERSTAND = "understand"
     APPLY = "apply"
@@ -19,6 +20,7 @@ class ACADEMIC_INTEGRITY_RULES_BloomLevel(Enum):
 
 
 class ACADEMIC_INTEGRITY_RULES_CompetencyTier(Enum):
+    """Class `ACADEMIC_INTEGRITY_RULES_CompetencyTier` implementation."""
     NOVICE = "novice"
     INTERMEDIATE = "intermediate"
     ADVANCED = "advanced"
@@ -27,6 +29,7 @@ class ACADEMIC_INTEGRITY_RULES_CompetencyTier(Enum):
 
 @dataclass
 class AcademicIntegrityRulesRecord:
+    """Class `AcademicIntegrityRulesRecord` implementation."""
     identifier: str
     title: str
     category: str
