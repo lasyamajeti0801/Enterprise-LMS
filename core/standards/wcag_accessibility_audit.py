@@ -10,6 +10,7 @@ from enum import Enum
 
 
 class WCAG_ACCESSIBILITY_AUDIT_BloomLevel(Enum):
+    """Class `WCAG_ACCESSIBILITY_AUDIT_BloomLevel` implementation."""
     REMEMBER = "remember"
     UNDERSTAND = "understand"
     APPLY = "apply"
@@ -19,6 +20,7 @@ class WCAG_ACCESSIBILITY_AUDIT_BloomLevel(Enum):
 
 
 class WCAG_ACCESSIBILITY_AUDIT_CompetencyTier(Enum):
+    """Class `WCAG_ACCESSIBILITY_AUDIT_CompetencyTier` implementation."""
     NOVICE = "novice"
     INTERMEDIATE = "intermediate"
     ADVANCED = "advanced"
@@ -27,6 +29,7 @@ class WCAG_ACCESSIBILITY_AUDIT_CompetencyTier(Enum):
 
 @dataclass
 class WcagAccessibilityAuditRecord:
+    """Class `WcagAccessibilityAuditRecord` implementation."""
     identifier: str
     title: str
     category: str
