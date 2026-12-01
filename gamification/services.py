@@ -137,12 +137,14 @@ class GamificationService:
 
 # Wire domain events into gamification triggers
 def _on_lesson_completed(student_id, lesson_id, course_id):
+    """Function `_on_lesson_completed` implementation."""
     student = get_session().query(StudentProfile).filter_by(id=student_id).first()
     if student:
         GamificationService.award_xp(student.user_id, 50)
         GamificationService.award_badge(student.user_id, "first_lesson")
 
 def _on_quiz_passed(student_id, quiz_id, percentage):
+    """Function `_on_quiz_passed` implementation."""
     student = get_session().query(StudentProfile).filter_by(id=student_id).first()
     if student:
         GamificationService.award_xp(student.user_id, 100)
@@ -150,6 +152,7 @@ def _on_quiz_passed(student_id, quiz_id, percentage):
             GamificationService.award_badge(student.user_id, "quiz_ace")
 
 def _on_course_completed(student_id, course_id):
+    """Function `_on_course_completed` implementation."""
     student = get_session().query(StudentProfile).filter_by(id=student_id).first()
     if student:
         GamificationService.award_xp(student.user_id, 500)
