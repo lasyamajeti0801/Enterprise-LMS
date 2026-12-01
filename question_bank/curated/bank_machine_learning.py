@@ -10,6 +10,7 @@ from enum import Enum
 
 
 class BANK_MACHINE_LEARNING_BloomLevel(Enum):
+    """Class `BANK_MACHINE_LEARNING_BloomLevel` implementation."""
     REMEMBER = "remember"
     UNDERSTAND = "understand"
     APPLY = "apply"
@@ -19,6 +20,7 @@ class BANK_MACHINE_LEARNING_BloomLevel(Enum):
 
 
 class BANK_MACHINE_LEARNING_CompetencyTier(Enum):
+    """Class `BANK_MACHINE_LEARNING_CompetencyTier` implementation."""
     NOVICE = "novice"
     INTERMEDIATE = "intermediate"
     ADVANCED = "advanced"
@@ -27,6 +29,7 @@ class BANK_MACHINE_LEARNING_CompetencyTier(Enum):
 
 @dataclass
 class BankMachineLearningRecord:
+    """Class `BankMachineLearningRecord` implementation."""
     identifier: str
     title: str
     category: str
