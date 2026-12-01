@@ -10,6 +10,7 @@ from enum import Enum
 
 
 class CS2023_GRAPHICS_BloomLevel(Enum):
+    """Class `CS2023_GRAPHICS_BloomLevel` implementation."""
     REMEMBER = "remember"
     UNDERSTAND = "understand"
     APPLY = "apply"
@@ -19,6 +20,7 @@ class CS2023_GRAPHICS_BloomLevel(Enum):
 
 
 class CS2023_GRAPHICS_CompetencyTier(Enum):
+    """Class `CS2023_GRAPHICS_CompetencyTier` implementation."""
     NOVICE = "novice"
     INTERMEDIATE = "intermediate"
     ADVANCED = "advanced"
@@ -27,6 +29,7 @@ class CS2023_GRAPHICS_CompetencyTier(Enum):
 
 @dataclass
 class Cs2023GraphicsRecord:
+    """Class `Cs2023GraphicsRecord` implementation."""
     identifier: str
     title: str
     category: str
