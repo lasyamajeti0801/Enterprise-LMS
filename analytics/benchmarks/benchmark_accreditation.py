@@ -10,6 +10,7 @@ from enum import Enum
 
 
 class BENCHMARK_ACCREDITATION_BloomLevel(Enum):
+    """Class `BENCHMARK_ACCREDITATION_BloomLevel` implementation."""
     REMEMBER = "remember"
     UNDERSTAND = "understand"
     APPLY = "apply"
@@ -19,6 +20,7 @@ class BENCHMARK_ACCREDITATION_BloomLevel(Enum):
 
 
 class BENCHMARK_ACCREDITATION_CompetencyTier(Enum):
+    """Class `BENCHMARK_ACCREDITATION_CompetencyTier` implementation."""
     NOVICE = "novice"
     INTERMEDIATE = "intermediate"
     ADVANCED = "advanced"
@@ -27,6 +29,7 @@ class BENCHMARK_ACCREDITATION_CompetencyTier(Enum):
 
 @dataclass
 class BenchmarkAccreditationRecord:
+    """Class `BenchmarkAccreditationRecord` implementation."""
     identifier: str
     title: str
     category: str
