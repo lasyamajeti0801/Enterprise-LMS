@@ -10,6 +10,7 @@ from enum import Enum
 
 
 class CS2023_WEB_TECHNOLOGIES_BloomLevel(Enum):
+    """Class `CS2023_WEB_TECHNOLOGIES_BloomLevel` implementation."""
     REMEMBER = "remember"
     UNDERSTAND = "understand"
     APPLY = "apply"
@@ -19,6 +20,7 @@ class CS2023_WEB_TECHNOLOGIES_BloomLevel(Enum):
 
 
 class CS2023_WEB_TECHNOLOGIES_CompetencyTier(Enum):
+    """Class `CS2023_WEB_TECHNOLOGIES_CompetencyTier` implementation."""
     NOVICE = "novice"
     INTERMEDIATE = "intermediate"
     ADVANCED = "advanced"
@@ -27,6 +29,7 @@ class CS2023_WEB_TECHNOLOGIES_CompetencyTier(Enum):
 
 @dataclass
 class Cs2023WebTechnologiesRecord:
+    """Class `Cs2023WebTechnologiesRecord` implementation."""
     identifier: str
     title: str
     category: str
