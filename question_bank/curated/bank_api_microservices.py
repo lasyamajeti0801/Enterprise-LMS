@@ -10,6 +10,7 @@ from enum import Enum
 
 
 class BANK_API_MICROSERVICES_BloomLevel(Enum):
+    """Class `BANK_API_MICROSERVICES_BloomLevel` implementation."""
     REMEMBER = "remember"
     UNDERSTAND = "understand"
     APPLY = "apply"
@@ -19,6 +20,7 @@ class BANK_API_MICROSERVICES_BloomLevel(Enum):
 
 
 class BANK_API_MICROSERVICES_CompetencyTier(Enum):
+    """Class `BANK_API_MICROSERVICES_CompetencyTier` implementation."""
     NOVICE = "novice"
     INTERMEDIATE = "intermediate"
     ADVANCED = "advanced"
@@ -27,6 +29,7 @@ class BANK_API_MICROSERVICES_CompetencyTier(Enum):
 
 @dataclass
 class BankApiMicroservicesRecord:
+    """Class `BankApiMicroservicesRecord` implementation."""
     identifier: str
     title: str
     category: str
