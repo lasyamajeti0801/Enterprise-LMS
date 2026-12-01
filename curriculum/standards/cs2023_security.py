@@ -10,6 +10,7 @@ from enum import Enum
 
 
 class CS2023_SECURITY_BloomLevel(Enum):
+    """Class `CS2023_SECURITY_BloomLevel` implementation."""
     REMEMBER = "remember"
     UNDERSTAND = "understand"
     APPLY = "apply"
@@ -19,6 +20,7 @@ class CS2023_SECURITY_BloomLevel(Enum):
 
 
 class CS2023_SECURITY_CompetencyTier(Enum):
+    """Class `CS2023_SECURITY_CompetencyTier` implementation."""
     NOVICE = "novice"
     INTERMEDIATE = "intermediate"
     ADVANCED = "advanced"
@@ -27,6 +29,7 @@ class CS2023_SECURITY_CompetencyTier(Enum):
 
 @dataclass
 class Cs2023SecurityRecord:
+    """Class `Cs2023SecurityRecord` implementation."""
     identifier: str
     title: str
     category: str
